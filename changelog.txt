@@ -1,7 +1,7 @@
 *** Canvas Changelog ***
 
 2026.07.12 - version 5.12.4
-* Change - Raised the minimum PHP requirement to 8.1 (Requires PHP: 8.1). Verified running on PHP 8.4 with WordPress 7.0 (marinebarbecues.com.au). Note: WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0.
+* Change - Raised the minimum PHP requirement to 8.1 (Requires PHP: 8.1). Verified running on PHP 8.4 with WordPress 7.0 on a live site. Note: WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0.
 * Update - Tested up to WordPress 7.0.
   style.css
 

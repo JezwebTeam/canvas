@@ -18,7 +18,7 @@ It is maintained by [Jezweb](https://www.jezweb.com.au/) for use on client sites
 
 ### 5.12.4
 
-- Raised the minimum PHP requirement to **8.1** (`Requires PHP: 8.1`) and bumped `Tested up to` to WordPress 7.0. Verified running on PHP 8.4 + WordPress 7.0 (marinebarbecues.com.au). No functional code changes. **Note:** WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0 — the theme code still runs there, but those versions are below the declared supported floor.
+- Raised the minimum PHP requirement to **8.1** (`Requires PHP: 8.1`) and bumped `Tested up to` to WordPress 7.0. Verified running on PHP 8.4 + WordPress 7.0 on a live site. No functional code changes. **Note:** WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0 — the theme code still runs there, but those versions are below the declared supported floor.
 
 ### 5.12.3
 
@@ -60,7 +60,7 @@ Minimum supported PHP is **8.1** (`Requires PHP: 8.1`). The theme code still run
 | 7.4 / 8.0 | Runs, but below the supported floor (no updates offered) |
 | 8.1 | Supported (minimum) |
 | 8.2 / 8.3 | Compatible |
-| 8.4 | Verified working (marinebarbecues.com.au, WordPress 7.0) |
+| 8.4 | Verified working (live site, WordPress 7.0) |
 
 ## Known limitations
 
